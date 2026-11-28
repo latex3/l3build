@@ -16,10 +16,10 @@ text $x+y$
 
 \TEST{--map}
 
-\SHOWPDFTAGSWITHOPTIONS{--map}
+\SHOWPDFTAGS[--map]
 
 \TEST{--xmp --hideid}
 
-\SHOWPDFTAGSWITHOPTIONS{--xmp --hideid}
+\SHOWPDFTAGS[--xmp --hideid]
 
 \end{document}
