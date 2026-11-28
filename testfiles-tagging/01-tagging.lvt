@@ -10,10 +10,16 @@
 
 text $x+y$
 
-\TEST{abc}
+\TEST{DEFAULT}
 
 \SHOWPDFTAGS
 
-\TEST{xyz}
+\TEST{--map}
+
+\SHOWPDFTAGS[--map]
+
+\TEST{--xmp --hideid}
+
+\SHOWPDFTAGS[--xmp --hideid]
 
 \end{document}

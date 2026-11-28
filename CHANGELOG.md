@@ -8,6 +8,12 @@ this project uses date-based 'snapshot' version identifiers.
 
 ## [Unreleased]
 
+### Added
+
+- Optional argument added to `\SHOWPDFTAGS`.  Allows options such as
+  `-hideid`, `--xmp` and `--map` to be passed to `show-pdf-tags` to
+  customize the XML display of the Structure Tree.
+
 ## [2026-10-19]
 
 ### Added
